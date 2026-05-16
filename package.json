@@ -1,4 +1,5 @@
 {
+  "homepage": "https://aditya-k-pandey.github.io/tic-tac-toe-game/",
   "name": "tic-tac-toe-githubpage",
   "private": true,
   "version": "0.0.0",
@@ -6,6 +7,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "predeploy": "npm run deploy",
+    "deploy": "gh-pages -d dist",
     "lint": "eslint .",
     "preview": "vite preview"
   },
